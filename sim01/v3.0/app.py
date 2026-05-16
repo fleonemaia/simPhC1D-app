@@ -7,10 +7,10 @@ from plot_utils import plot_spectra, plot_spectra_with_am15g, plot_heatmap
 from scipy.constants import e, h, c
 
 # Page Config
-st.set_page_config(page_title="1D PhC Simulator v2.0", layout="wide")
+st.set_page_config(page_title="1D PhC Simulator v3.0", layout="wide")
 
-st.title("☀️ 1D Photonic Crystal Simulator v2.0")
-st.markdown("A premium research tool for Microcavity Solar Cell architectures using the Transfer Matrix Method.")
+st.title("☀️ 1D Photonic Crystal Simulator v3.0")
+st.markdown("A premium research tool for Microcavity Solar Cell architectures using the official PyPI `tmm` package.")
 
 # --- SIDEBAR: Global Settings ---
 with st.sidebar:
