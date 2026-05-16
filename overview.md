@@ -22,7 +22,7 @@ The design of highly efficient thin-film photovoltaics necessitates precise mana
 ## Codebase Architecture
 
 The application is highly modularized for maintainability and scientific rigor:
-- `physics.py`: Contains the rigorous TMM formalism, handling phase shifts, propagation matrices, and complex linear algebra operations.
-- `materials.py`: Manages the definitions of physical geometries and wavelength-dependent refractive indices.
-- `plot_utils.py`: Offers specialized visualization routines for interpreting the resulting R, T, and A spectra.
-- `app.py`: The entry point, providing an accessible web-based interface to configure the simulation space and initialize the TMM routines.
+- `sim/physics.py`: Contains the rigorous TMM formalism, handling phase shifts, propagation matrices, and complex linear algebra operations.
+- `sim/materials.py`: Manages the definitions of physical geometries and wavelength-dependent refractive indices.
+- `sim/plot_utils.py`: Offers specialized visualization routines for interpreting the resulting R, T, and A spectra.
+- `sim/app.py`: The entry point, providing an accessible web-based interface to configure the simulation space and initialize the TMM routines.

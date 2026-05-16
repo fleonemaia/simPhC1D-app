@@ -12,10 +12,10 @@ This repository contains a mathematical tool designed for the optimization and s
 ## Architecture
 
 The simulator is built with a modular structure to separate the UI, physics logic, and data visualization:
-- `physics.py`: Implementation of the Transfer Matrix Method (TMM) to resolve boundary conditions and compute field propagation.
-- `materials.py`: Optical property definitions and parameter management.
-- `plot_utils.py`: Matplotlib integration for data visualization.
-- `app.py`: Streamlit-based web interface to drive the simulation and visualize results interactively.
+- `sim/physics.py`: Implementation of the Transfer Matrix Method (TMM) to resolve boundary conditions and compute field propagation.
+- `sim/materials.py`: Optical property definitions and parameter management.
+- `sim/plot_utils.py`: Plotly integration for data visualization.
+- `sim/app.py`: Streamlit-based web interface to drive the simulation and visualize results interactively.
 
 ## Conceptual Background
 
@@ -24,27 +24,26 @@ The software acts as a design tool for the specialized front and rear PhC struct
 - Photonic band edge effects (slow light generation).
 - Fabry-Perot microcavity resonance (light trapping and recycling).
 
-For an in-depth scientific explanation of the modeled phenomena, refer to `sim01/photon_journey_conceptual_model.md` and the `overview.md` file in the root.
+For an in-depth scientific explanation of the modeled phenomena, refer to `optical_propagation_in_PhC1D_solar_cells.md` and the `overview.md` file in the root.
 
 ## Requirements
 
 - Python 3.x
 - `numpy`
 - `pandas`
-- `matplotlib`
-- `streamlit`
 - `plotly`
+- `streamlit`
 - `scipy`
 - `tmm`
 
 To install the necessary dependencies, run:
 ```bash
-pip install -r requirements.txt
+pip install -r sim/requirements.txt
 ```
 
 ## Usage
 
 To launch the simulator interface, execute:
 ```bash
-streamlit run app.py
+streamlit run sim/app.py
 ```

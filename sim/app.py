@@ -22,7 +22,6 @@ with st.sidebar:
     
     st.subheader("Advanced Modes")
     sweep_angles = st.checkbox("Angle of Incidence Sweep (Heatmap)")
-    overlay_exp = st.checkbox("Overlay Experimental Data (Figura 3)")
     
     if not sweep_angles:
         angle_inc = st.number_input("Incidence Angle (°)", value=0.0, step=1.0, min_value=0.0, max_value=89.9)
@@ -201,13 +200,6 @@ if st.button("🚀 Run Simulation", use_container_width=True, type="primary"):
             else:
                 fig = plot_spectra(wavelengths, R, T, A)
                 
-            if overlay_exp:
-                try:
-                    exp_data = np.loadtxt(r"c:\repositories\photoniccrystal1dsimulator-app\v1.0\input\input_krc\1.3109781 - Figura 3.txt")
-                    fig.add_trace(go.Scatter(x=exp_data[:, 0], y=exp_data[:, 1], mode='lines', name='Experimental (Figura 3)', line=dict(color='black', dash='dash', width=2)))
-                except Exception as e:
-                    st.error(f"Could not load experimental data: {e}")
-
             st.plotly_chart(fig, use_container_width=True)
             
         else:
